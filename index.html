@@ -1,7 +1,6 @@
 <html>
 <head>
-    <title>Bolón Dorado</title>
-
+<title>Bolón Dorado</title>
     <style>
 
         * {
@@ -155,6 +154,54 @@
             color: #FFC400;
         }
 
+        /* NUEVA SECCIÓN: BOLONES Y PRECIOS */
+
+        .menu-bolones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
+        }
+
+        .bolon-card {
+            background: #211b16;
+            border: 2px solid #FFC400;
+            border-radius: 15px;
+            padding: 18px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .bolon-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 18px rgba(255, 196, 0, 0.4);
+        }
+
+        .bolon-card img {
+            display: block;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #FFC400;
+        }
+
+        .bolon-card h3 {
+            color: #FFC400;
+            font-size: 22px;
+        }
+
+        .bolon-card p {
+            color: white;
+        }
+
+        .bolon-precio {
+            color: #FFC400 !important;
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
         /* ESTILO DE FUENTE */
 
         .letras {
@@ -212,11 +259,7 @@
 
     </style>
 </head>
-
 <body>
-
-    <!-- ENCABEZADO -->
-
     <header id="inicio">
 
         <h1>BOLÓN DORADO</h1>
@@ -224,9 +267,6 @@
         <h3>El auténtico sabor del chicharrón</h3>
 
     </header>
-
-    <!-- MENÚ DE NAVEGACIÓN -->
-
     <nav>
 
         <a href="#inicio">INICIO</a>
@@ -235,14 +275,13 @@
 
         <a href="#logotipo">LOGOTIPO</a>
 
+        <a href="#precios">PRECIOS</a>
+
         <a href="#historia">HISTORIA</a>
 
         <a href="#autor">AUTOR</a>
 
     </nav>
-
-    <!-- VIDEO -->
-
     <section id="video">
 
         <h2>Nuestro video</h2>
@@ -253,9 +292,6 @@
         </video>
 
     </section>
-
-    <!-- LOGOTIPO -->
-
     <section id="logotipo">
 
         <h2>Nuestro logotipo</h2>
@@ -267,88 +303,104 @@
         >
 
     </section>
+    <section id="precios">
 
-    <!-- HISTORIA -->
+        <h2>Nuestros bolones y precios</h2>
 
+        <p>
+            Disfruta del auténtico sabor ecuatoriano.
+            ¡Escoge tu bolón favorito!
+        </p>
+
+        <div class="menu-bolones">
+            <article class="bolon-card">
+
+                <img
+                    src="bolon-queso.jpg"
+                    alt="Bolón de queso"
+                >
+                <h3>Bolón de queso</h3>
+                <p>
+                    Delicioso bolón de verde
+                    acompañado de queso.
+                </p>
+                <p class="bolon-precio">$1.50</p>
+            </article>
+            <article class="bolon-card">
+
+                <img
+                    src="bolon-chicharron.jpg"
+                    alt="Bolón de chicharrón"
+                >
+                <h3>Bolón de chicharrón</h3>
+                <p>
+                    Tradicional bolón de verde
+                    con delicioso chicharrón.
+                </p>
+                <p class="bolon-precio">$2.00</p>
+            </article>
+            <article class="bolon-card">
+                <img
+                    src="bolon-mixto.jpg"
+                    alt="Bolón mixto"
+                >
+                <h3>Bolón mixto</h3>
+                <p>
+                    Una combinación especial
+                    de queso y chicharrón.
+                </p>
+                <p class="bolon-precio">$2.50</p>
+            </article>
+        </div>
+    </section>
     <section id="historia">
-
         <h2>La historia de Bolón Dorado</h2>
-
         <p>
             En el corazón de la gastronomía ecuatoriana nace Bolón Dorado,
             un emprendimiento inspirado en uno de los platos más
             tradicionales y queridos de nuestro país: el delicioso
             bolón de verde.
-
             <br><br>
-
             Nuestra idea nace del deseo de compartir el auténtico sabor
             de la Costa ecuatoriana, ofreciendo un producto preparado
             con dedicación, ingredientes de calidad y mucho cariño.
-
             <br><br>
-
             Nuestro ingrediente principal es el plátano verde,
             acompañado del delicioso chicharrón, que juntos crean
             una combinación irresistible de sabor y tradición.
-
             <br><br>
-
             En Bolón Dorado creemos que cada bolón representa una parte
             de nuestra cultura, nuestras costumbres y el orgullo
             de ser ecuatorianos.
-
             <br><br>
-
             Nuestro objetivo es llevar a cada cliente una experiencia
             llena de sabor, calidad y tradición, haciendo que cada
             bocado sea especial.
         </p>
-
         <img
             src="bolondorado.png"
             class="historia-img"
             alt="Bolones de verde con chicharrón"
         >
-
     </section>
-
-    <!-- FRASE DEL EMPRENDIMIENTO -->
-
     <section>
-
         <p class="letras">
             ¡El sabor que conquista!
         </p>
-
         <p>
             Nuestra marca representa la tradición,
             el sabor y la gastronomía ecuatoriana.
         </p>
-
     </section>
-
-    <!-- AUTOR -->
-
     <section id="autor">
-
         <h2>Autores del proyecto</h2>
-
         <p>
             Hecho por Mike La Rosa y Matias Vera Arreaga.
         </p>
-
     </section>
-
-    <!-- PIE DE PÁGINA -->
-
     <footer>
-
-        <h2>BOLÓN DORADO</h2>
-
+ <h2>BOLÓN DORADO</h2>
         <p>El auténtico sabor del chicharrón</p>
-
     </footer>
-
 </body>
 </html>
