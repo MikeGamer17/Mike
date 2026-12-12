@@ -1,7 +1,19 @@
-<html>
+
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-<title>Bolón Dorado</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bolón Dorado</title>
+
     <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             background-image: url("Banner de Bolón de Chicharrón Ecuatoriano.png");
@@ -13,44 +25,108 @@
             font-family: "Trebuchet MS", sans-serif;
         }
 
+        /* ENCABEZADO */
+
         header {
-            background-color: rgba(0, 0, 0, 0.80);
+            background-color: rgba(0, 0, 0, 0.85);
             text-align: center;
             padding: 25px;
             border-bottom: 5px solid #FFC400;
         }
 
-        h1 {
+        header h1 {
             color: #FFC400;
             font-size: 50px;
             font-weight: bold;
+            margin: 10px;
         }
 
-        h2 {
-            color: #FFC400;
-            text-align: center;
+        header h3 {
+            margin-bottom: 5px;
         }
+
+        /* MENÚ */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            background-color: rgba(0, 0, 0, 0.92);
+            padding: 18px;
+            border-bottom: 2px solid #FFC400;
+        }
+
+        nav a {
+            color: #FFC400;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #FFC400;
+            color: black;
+        }
+
+        /* SECCIONES */
 
         section {
-            background-color: rgba(0, 0, 0, 0.85);
+            background-color: rgba(0, 0, 0, 0.88);
             margin: 30px auto;
             padding: 25px;
             width: 80%;
+            max-width: 950px;
             border: 2px solid #FFC400;
             border-radius: 15px;
             text-align: center;
         }
 
+        h2 {
+            color: #FFC400;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        /* VIDEO */
+
         video {
+            display: block;
             width: 80%;
             max-width: 650px;
+            margin: 20px auto;
             border: 4px solid #FFC400;
             border-radius: 10px;
         }
 
+        /* LOGOTIPO */
+
         .logo {
             width: 350px;
             max-width: 90%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+        }
+
+        /* IMAGEN DE LA HISTORIA */
+
+        .historia-img {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin: 20px auto;
+            border: 3px solid #FFC400;
+            border-radius: 12px;
         }
 
         /* PALETA DE COLORES */
@@ -94,62 +170,191 @@
             font-weight: bold;
         }
 
+        /* PIE DE PÁGINA */
+
         footer {
             background-color: black;
             text-align: center;
             padding: 20px;
             border-top: 4px solid #FFC400;
+            margin-top: 30px;
+        }
+
+        footer h2 {
+            color: #FFC400;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 35px;
+            }
+
+            section {
+                width: 94%;
+                padding: 18px;
+            }
+
+            nav {
+                gap: 8px;
+            }
+
+            nav a {
+                font-size: 13px;
+                padding: 7px;
+            }
+
+            video {
+                width: 100%;
+            }
+
+            .letras {
+                font-size: 23px;
+            }
+
         }
 
     </style>
-
 </head>
 
 <body>
-    <header>
+
+    <!-- ENCABEZADO -->
+
+    <header id="inicio">
 
         <h1>BOLÓN DORADO</h1>
 
         <h3>El auténtico sabor del chicharrón</h3>
 
     </header>
-    <section>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav>
+
+        <a href="#inicio">INICIO</a>
+
+        <a href="#video">VIDEO</a>
+
+        <a href="#logotipo">LOGOTIPO</a>
+
+        <a href="#historia">HISTORIA</a>
+
+        <a href="#autor">AUTOR</a>
+
+    </nav>
+
+    <!-- VIDEO -->
+
+    <section id="video">
+
         <h2>Nuestro video</h2>
+
         <video controls>
             <source src="proyecto1.mp4" type="video/mp4">
             Tu navegador no puede reproducir este video.
         </video>
+
     </section>
-    <section>
+
+    <!-- LOGOTIPO -->
+
+    <section id="logotipo">
+
         <h2>Nuestro logotipo</h2>
-        <img src="Bolón Dorado_ Sabor Ecuatoriano.png"
-class="logo" alt="Logo Bolón Dorado">
-</section>
-<section>
-<h2>La historia de Bolón Dorado</h2>
-<p>En el corazón de la gastronomía ecuatoriana nace Bolón Dorado, un emprendimiento inspirado en uno de los platos más tradicionales y queridos de nuestro país: el delicioso bolón de verde.
 
-Nuestra idea nace del deseo de compartir el auténtico sabor de la Costa ecuatoriana, ofreciendo un producto preparado con dedicación, ingredientes de calidad y mucho cariño.
+        <img
+            src="Bolón Dorado_ Sabor Ecuatoriano.png"
+            class="logo"
+            alt="Logo Bolón Dorado"
+        >
 
-Nuestro ingrediente principal es el plátano verde, acompañado del delicioso chicharrón, que juntos crean una combinación irresistible de sabor y tradición.
+    </section>
 
-En Bolón Dorado creemos que cada bolón representa una parte de nuestra cultura, nuestras costumbres y el orgullo de ser ecuatorianos.
+    <!-- HISTORIA -->
 
-Nuestro objetivo es llevar a cada cliente una experiencia llena de sabor, calidad y tradición, haciendo que cada bocado sea especial.</p>
-<img src="bolondorado.png" width="1080" height="700">
-</section>
-<section>
-<p class="letras">
-¡El sabor que conquista!
-</p>
-<p>
-Nuestra marca representa la tradición,
-el sabor y la gastronomía ecuatoriana.
-</p>
-</section>
-<footer>
-<h2>BOLÓN DORADO</h2>
-<p>El auténtico sabor del chicharrón</p>
-</footer>
+    <section id="historia">
+
+        <h2>La historia de Bolón Dorado</h2>
+
+        <p>
+            En el corazón de la gastronomía ecuatoriana nace Bolón Dorado,
+            un emprendimiento inspirado en uno de los platos más
+            tradicionales y queridos de nuestro país: el delicioso
+            bolón de verde.
+
+            <br><br>
+
+            Nuestra idea nace del deseo de compartir el auténtico sabor
+            de la Costa ecuatoriana, ofreciendo un producto preparado
+            con dedicación, ingredientes de calidad y mucho cariño.
+
+            <br><br>
+
+            Nuestro ingrediente principal es el plátano verde,
+            acompañado del delicioso chicharrón, que juntos crean
+            una combinación irresistible de sabor y tradición.
+
+            <br><br>
+
+            En Bolón Dorado creemos que cada bolón representa una parte
+            de nuestra cultura, nuestras costumbres y el orgullo
+            de ser ecuatorianos.
+
+            <br><br>
+
+            Nuestro objetivo es llevar a cada cliente una experiencia
+            llena de sabor, calidad y tradición, haciendo que cada
+            bocado sea especial.
+        </p>
+
+        <img
+            src="bolondorado.png"
+            class="historia-img"
+            alt="Bolones de verde con chicharrón"
+        >
+
+    </section>
+
+    <!-- FRASE DEL EMPRENDIMIENTO -->
+
+    <section>
+
+        <p class="letras">
+            ¡El sabor que conquista!
+        </p>
+
+        <p>
+            Nuestra marca representa la tradición,
+            el sabor y la gastronomía ecuatoriana.
+        </p>
+
+    </section>
+
+    <!-- AUTOR -->
+
+    <section id="autor">
+
+        <h2>Autores del proyecto</h2>
+
+        <p>
+            Hecho por Mike La Rosa y Matias Vera Arreaga.
+        </p>
+
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <h2>BOLÓN DORADO</h2>
+
+        <p>El auténtico sabor del chicharrón</p>
+
+    </footer>
+
 </body>
 </html>
